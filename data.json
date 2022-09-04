@@ -1,5 +1,5 @@
 {
-  "date": "2022-09-04T18:33:27.518Z",
+  "date": "2022-09-04T20:35:14.710Z",
   "url": "https://matomo.fabrique.social.gouv.fr",
   "data": [
     {
@@ -4364,9 +4364,9 @@
       "stats": {
         "live": [
           {
-            "visits": "1365",
-            "actions": "4071",
-            "visitors": "1358",
+            "visits": "1497",
+            "actions": "4570",
+            "visitors": "1491",
             "visitsConverted": "0"
           }
         ],
@@ -14127,10 +14127,10 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "15",
-            "visitors": "1",
-            "visitsConverted": "0"
+            "visits": "0",
+            "actions": 0,
+            "visitors": 0,
+            "visitsConverted": 0
           }
         ],
         "visits": [
@@ -17987,7 +17987,7 @@
         "live": [
           {
             "visits": "2",
-            "actions": "21",
+            "actions": "3",
             "visitors": "2",
             "visitsConverted": "0"
           }
@@ -25916,10 +25916,10 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "3",
-            "visitors": "2",
-            "visitsConverted": "0"
+            "visits": "0",
+            "actions": 0,
+            "visitors": 0,
+            "visitsConverted": 0
           }
         ],
         "visits": [
@@ -29975,9 +29975,9 @@
       "stats": {
         "live": [
           {
-            "visits": "3",
-            "actions": "3",
-            "visitors": "3",
+            "visits": "1",
+            "actions": "1",
+            "visitors": "1",
             "visitsConverted": "0"
           }
         ],
@@ -32269,9 +32269,9 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "14",
-            "visitors": "2",
+            "visits": "3",
+            "actions": "8",
+            "visitors": "3",
             "visitsConverted": "0"
           }
         ],
@@ -34184,9 +34184,9 @@
       "stats": {
         "live": [
           {
-            "visits": "27",
-            "actions": "478",
-            "visitors": "27",
+            "visits": "28",
+            "actions": "263",
+            "visitors": "28",
             "visitsConverted": "0"
           }
         ],
@@ -44130,9 +44130,9 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "2",
-            "visitors": "2",
+            "visits": "3",
+            "actions": "3",
+            "visitors": "3",
             "visitsConverted": "0"
           }
         ],
@@ -48287,9 +48287,9 @@
       "stats": {
         "live": [
           {
-            "visits": "124",
-            "actions": "2031",
-            "visitors": "123",
+            "visits": "106",
+            "actions": "1823",
+            "visitors": "105",
             "visitsConverted": "0"
           }
         ],
@@ -49637,10 +49637,10 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "1",
-            "visitors": "1",
-            "visitsConverted": "0"
+            "visits": "0",
+            "actions": 0,
+            "visitors": 0,
+            "visitsConverted": 0
           }
         ],
         "visits": [
@@ -53597,9 +53597,9 @@
       "stats": {
         "live": [
           {
-            "visits": "44",
-            "actions": "394",
-            "visitors": "44",
+            "visits": "54",
+            "actions": "581",
+            "visitors": "54",
             "visitsConverted": "0"
           }
         ],
@@ -56348,9 +56348,9 @@
       "stats": {
         "live": [
           {
-            "visits": "31",
-            "actions": "64",
-            "visitors": "31",
+            "visits": "38",
+            "actions": "100",
+            "visitors": "38",
             "visitsConverted": "0"
           }
         ],
@@ -58748,9 +58748,9 @@
       "stats": {
         "live": [
           {
-            "visits": "62",
-            "actions": "513",
-            "visitors": "62",
+            "visits": "75",
+            "actions": "670",
+            "visitors": "75",
             "visitsConverted": "0"
           }
         ],
@@ -61835,10 +61835,10 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "12",
-            "visitors": "1",
-            "visitsConverted": "0"
+            "visits": "0",
+            "actions": 0,
+            "visitors": 0,
+            "visitsConverted": 0
           }
         ],
         "visits": [
@@ -74410,9 +74410,9 @@
       "stats": {
         "live": [
           {
-            "visits": "197",
-            "actions": "891",
-            "visitors": "195",
+            "visits": "245",
+            "actions": "1191",
+            "visitors": "242",
             "visitsConverted": "0"
           }
         ],
@@ -81027,9 +81027,9 @@
       "stats": {
         "live": [
           {
-            "visits": "255",
-            "actions": "367",
-            "visitors": "255",
+            "visits": "390",
+            "actions": "485",
+            "visitors": "390",
             "visitsConverted": "0"
           }
         ],
@@ -89273,9 +89273,9 @@
       "stats": {
         "live": [
           {
-            "visits": "9",
-            "actions": "63",
-            "visitors": "8",
+            "visits": "10",
+            "actions": "89",
+            "visitors": "10",
             "visitsConverted": "0"
           }
         ],
