@@ -1,5 +1,5 @@
 {
-  "date": "2022-09-05T20:37:45.295Z",
+  "date": "2022-09-06T08:43:19.050Z",
   "url": "https://matomo.fabrique.social.gouv.fr",
   "data": [
     {
@@ -28,13 +28,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "1",
+            "actions": "1",
+            "visitors": "1",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -257,22 +273,6 @@
               "bounce_rate": "47%",
               "nb_actions_per_visit": 2.4,
               "avg_time_on_site": 113
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 18,
-              "nb_users": 0,
-              "nb_visits": 18,
-              "nb_actions": 40,
-              "nb_visits_converted": 0,
-              "bounce_count": 14,
-              "sum_visit_length": 920,
-              "max_actions": 16,
-              "bounce_rate": "78%",
-              "nb_actions_per_visit": 2.2,
-              "avg_time_on_site": 51
             }
           }
         ],
@@ -1008,13 +1008,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "3",
+            "actions": "36",
+            "visitors": "3",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -1237,22 +1253,6 @@
               "bounce_rate": "0%",
               "nb_actions_per_visit": 171.5,
               "avg_time_on_site": 136
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 9,
-              "nb_users": 0,
-              "nb_visits": 11,
-              "nb_actions": 847,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 7457,
-              "max_actions": 188,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 77,
-              "avg_time_on_site": 678
             }
           }
         ],
@@ -2351,13 +2351,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2227",
-            "actions": "6664",
-            "visitors": "2212",
+            "visits": "3541",
+            "actions": "11180",
+            "visitors": "3519",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -2580,22 +2596,6 @@
               "bounce_rate": "45%",
               "nb_actions_per_visit": 3.3,
               "avg_time_on_site": 112
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 34409,
-              "nb_users": 0,
-              "nb_visits": 37458,
-              "nb_actions": 122075,
-              "nb_visits_converted": 0,
-              "bounce_count": 17547,
-              "sum_visit_length": 4265704,
-              "max_actions": 208,
-              "bounce_rate": "47%",
-              "nb_actions_per_visit": 3.3,
-              "avg_time_on_site": 114
             }
           }
         ],
@@ -5478,13 +5478,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "29",
+            "actions": "220",
+            "visitors": "29",
+            "visitsConverted": "10"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -5707,22 +5723,6 @@
               "bounce_rate": "9%",
               "nb_actions_per_visit": 8.1,
               "avg_time_on_site": 751
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 103,
-              "nb_users": 69,
-              "nb_visits": 187,
-              "nb_actions": 1459,
-              "nb_visits_converted": 56,
-              "bounce_count": 7,
-              "sum_visit_length": 123358,
-              "max_actions": 111,
-              "bounce_rate": "4%",
-              "nb_actions_per_visit": 7.8,
-              "avg_time_on_site": 660
             }
           }
         ],
@@ -6772,13 +6772,29 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "31",
-            "visitors": "1",
+            "visits": "7",
+            "actions": "28",
+            "visitors": "7",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -7001,22 +7017,6 @@
               "bounce_rate": "25%",
               "nb_actions_per_visit": 8.4,
               "avg_time_on_site": 498
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 56,
-              "nb_users": 0,
-              "nb_visits": 56,
-              "nb_actions": 539,
-              "nb_visits_converted": 0,
-              "bounce_count": 12,
-              "sum_visit_length": 32255,
-              "max_actions": 125,
-              "bounce_rate": "21%",
-              "nb_actions_per_visit": 9.6,
-              "avg_time_on_site": 576
             }
           }
         ],
@@ -7337,13 +7337,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "11",
-            "visitors": "2",
+            "visits": "37",
+            "actions": "177",
+            "visitors": "36",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -7566,22 +7582,6 @@
               "bounce_rate": "32%",
               "nb_actions_per_visit": 6.2,
               "avg_time_on_site": 309
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 419,
-              "nb_users": 0,
-              "nb_visits": 486,
-              "nb_actions": 3062,
-              "nb_visits_converted": 0,
-              "bounce_count": 165,
-              "sum_visit_length": 138140,
-              "max_actions": 100,
-              "bounce_rate": "34%",
-              "nb_actions_per_visit": 6.3,
-              "avg_time_on_site": 284
             }
           }
         ],
@@ -8474,6 +8474,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -8696,22 +8712,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -8855,13 +8855,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "10",
-            "visitors": "2",
+            "visits": "7",
+            "actions": "46",
+            "visitors": "7",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -9084,22 +9100,6 @@
               "bounce_rate": "3%",
               "nb_actions_per_visit": 5.7,
               "avg_time_on_site": 124
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 99,
-              "nb_users": 47,
-              "nb_visits": 113,
-              "nb_actions": 703,
-              "nb_visits_converted": 0,
-              "bounce_count": 3,
-              "sum_visit_length": 16274,
-              "max_actions": 76,
-              "bounce_rate": "3%",
-              "nb_actions_per_visit": 6.2,
-              "avg_time_on_site": 144
             }
           }
         ],
@@ -10338,6 +10338,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -10547,22 +10563,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -11003,6 +11003,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -11225,22 +11241,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -11384,13 +11384,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "2",
-            "visitors": "2",
+            "visits": "259",
+            "actions": "1823",
+            "visitors": "242",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -11613,22 +11629,6 @@
               "bounce_rate": "24%",
               "nb_actions_per_visit": 9.7,
               "avg_time_on_site": 999
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 638,
-              "nb_users": 1,
-              "nb_visits": 1411,
-              "nb_actions": 14185,
-              "nb_visits_converted": 0,
-              "bounce_count": 373,
-              "sum_visit_length": 1331312,
-              "max_actions": 316,
-              "bounce_rate": "26%",
-              "nb_actions_per_visit": 10.1,
-              "avg_time_on_site": 944
             }
           }
         ],
@@ -12798,13 +12798,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "1",
+            "actions": "3",
+            "visitors": "1",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -13015,22 +13031,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -13400,13 +13400,29 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "1",
-            "visitors": "1",
+            "visits": "2",
+            "actions": "5",
+            "visitors": "2",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -13629,22 +13645,6 @@
               "bounce_rate": "59%",
               "nb_actions_per_visit": 2.3,
               "avg_time_on_site": 98
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 42,
-              "nb_users": 0,
-              "nb_visits": 42,
-              "nb_actions": 81,
-              "nb_visits_converted": 0,
-              "bounce_count": 26,
-              "sum_visit_length": 1402,
-              "max_actions": 11,
-              "bounce_rate": "62%",
-              "nb_actions_per_visit": 1.9,
-              "avg_time_on_site": 33
             }
           }
         ],
@@ -14463,13 +14463,29 @@
       "stats": {
         "live": [
           {
-            "visits": "5",
-            "actions": "21",
-            "visitors": "5",
+            "visits": "1",
+            "actions": "1",
+            "visitors": "1",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -14692,22 +14708,6 @@
               "bounce_rate": "27%",
               "nb_actions_per_visit": 2.6,
               "avg_time_on_site": 162
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 36,
-              "nb_users": 0,
-              "nb_visits": 39,
-              "nb_actions": 106,
-              "nb_visits_converted": 0,
-              "bounce_count": 12,
-              "sum_visit_length": 3248,
-              "max_actions": 13,
-              "bounce_rate": "31%",
-              "nb_actions_per_visit": 2.7,
-              "avg_time_on_site": 83
             }
           }
         ],
@@ -15320,13 +15320,29 @@
       "stats": {
         "live": [
           {
-            "visits": "35",
-            "actions": "539",
-            "visitors": "35",
+            "visits": "13",
+            "actions": "281",
+            "visitors": "12",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -15549,22 +15565,6 @@
               "bounce_rate": "1%",
               "nb_actions_per_visit": 13.8,
               "avg_time_on_site": 159
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 201,
-              "nb_users": 201,
-              "nb_visits": 276,
-              "nb_actions": 4725,
-              "nb_visits_converted": 0,
-              "bounce_count": 3,
-              "sum_visit_length": 51076,
-              "max_actions": 148,
-              "bounce_rate": "1%",
-              "nb_actions_per_visit": 17.1,
-              "avg_time_on_site": 185
             }
           }
         ],
@@ -15839,13 +15839,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "2",
-            "visitors": "2",
+            "visits": "11",
+            "actions": "61",
+            "visitors": "11",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -16068,22 +16084,6 @@
               "bounce_rate": "49%",
               "nb_actions_per_visit": 4.3,
               "avg_time_on_site": 135
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 138,
-              "nb_users": 1,
-              "nb_visits": 144,
-              "nb_actions": 438,
-              "nb_visits_converted": 0,
-              "bounce_count": 77,
-              "sum_visit_length": 16512,
-              "max_actions": 42,
-              "bounce_rate": "53%",
-              "nb_actions_per_visit": 3,
-              "avg_time_on_site": 115
             }
           }
         ],
@@ -16914,13 +16914,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "2",
+            "actions": "5",
+            "visitors": "2",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -17143,22 +17159,6 @@
               "bounce_rate": "43%",
               "nb_actions_per_visit": 1.9,
               "avg_time_on_site": 126
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 1,
-              "nb_users": 0,
-              "nb_visits": 1,
-              "nb_actions": 3,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 165,
-              "max_actions": 3,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 3,
-              "avg_time_on_site": 165
             }
           }
         ],
@@ -17528,13 +17528,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "4",
+            "actions": "7",
+            "visitors": "4",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -17757,22 +17773,6 @@
               "bounce_rate": "60%",
               "nb_actions_per_visit": 2.8,
               "avg_time_on_site": 142
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 5,
-              "nb_users": 0,
-              "nb_visits": 5,
-              "nb_actions": 5,
-              "nb_visits_converted": 0,
-              "bounce_count": 5,
-              "sum_visit_length": 0,
-              "max_actions": 1,
-              "bounce_rate": "100%",
-              "nb_actions_per_visit": 1,
-              "avg_time_on_site": 0
             }
           }
         ],
@@ -18348,6 +18348,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -18570,22 +18586,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -18736,6 +18736,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -18959,22 +18975,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -19125,6 +19125,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -19348,22 +19364,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -19514,6 +19514,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -19737,22 +19753,6 @@
               "nb_actions_per_visit": 1,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -19903,6 +19903,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -20126,22 +20142,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -20292,6 +20292,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -20502,22 +20518,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -20784,13 +20784,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "2",
-            "visitors": "2",
+            "visits": "5",
+            "actions": "6",
+            "visitors": "5",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -21013,22 +21029,6 @@
               "bounce_rate": "72%",
               "nb_actions_per_visit": 1.8,
               "avg_time_on_site": 76
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 19,
-              "nb_users": 0,
-              "nb_visits": 20,
-              "nb_actions": 31,
-              "nb_visits_converted": 0,
-              "bounce_count": 14,
-              "sum_visit_length": 2405,
-              "max_actions": 6,
-              "bounce_rate": "70%",
-              "nb_actions_per_visit": 1.6,
-              "avg_time_on_site": 120
             }
           }
         ],
@@ -21688,13 +21688,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "1",
+            "actions": "1",
+            "visitors": "1",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -21917,22 +21933,6 @@
               "bounce_rate": "29%",
               "nb_actions_per_visit": 1.7,
               "avg_time_on_site": 8
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 6,
-              "nb_users": 0,
-              "nb_visits": 6,
-              "nb_actions": 9,
-              "nb_visits_converted": 0,
-              "bounce_count": 4,
-              "sum_visit_length": 1668,
-              "max_actions": 3,
-              "bounce_rate": "67%",
-              "nb_actions_per_visit": 1.5,
-              "avg_time_on_site": 278
             }
           }
         ],
@@ -22511,6 +22511,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -22720,22 +22736,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -23036,13 +23036,29 @@
       "stats": {
         "live": [
           {
-            "visits": "135",
-            "actions": "2617",
-            "visitors": "135",
+            "visits": "38",
+            "actions": "695",
+            "visitors": "38",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -23265,22 +23281,6 @@
               "bounce_rate": "4%",
               "nb_actions_per_visit": 19.4,
               "avg_time_on_site": 275
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 601,
-              "nb_users": 601,
-              "nb_visits": 757,
-              "nb_actions": 14647,
-              "nb_visits_converted": 0,
-              "bounce_count": 18,
-              "sum_visit_length": 188931,
-              "max_actions": 127,
-              "bounce_rate": "2%",
-              "nb_actions_per_visit": 19.3,
-              "avg_time_on_site": 250
             }
           }
         ],
@@ -23555,13 +23555,29 @@
       "stats": {
         "live": [
           {
-            "visits": "6",
-            "actions": "8",
-            "visitors": "6",
+            "visits": "7",
+            "actions": "12",
+            "visitors": "7",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -23784,22 +23800,6 @@
               "bounce_rate": "40%",
               "nb_actions_per_visit": 2.4,
               "avg_time_on_site": 48
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 45,
-              "nb_users": 0,
-              "nb_visits": 50,
-              "nb_actions": 103,
-              "nb_visits_converted": 0,
-              "bounce_count": 24,
-              "sum_visit_length": 969,
-              "max_actions": 7,
-              "bounce_rate": "48%",
-              "nb_actions_per_visit": 2.1,
-              "avg_time_on_site": 19
             }
           }
         ],
@@ -24771,6 +24771,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -24992,22 +25008,6 @@
               "bounce_rate": "50%",
               "nb_actions_per_visit": 2,
               "avg_time_on_site": 5
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 3,
-              "nb_users": 0,
-              "nb_visits": 3,
-              "nb_actions": 8,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 33,
-              "max_actions": 4,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 2.7,
-              "avg_time_on_site": 11
             }
           }
         ],
@@ -25481,13 +25481,29 @@
       "stats": {
         "live": [
           {
-            "visits": "71",
-            "actions": "702",
-            "visitors": "70",
+            "visits": "105",
+            "actions": "1453",
+            "visitors": "103",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -25710,22 +25726,6 @@
               "bounce_rate": "12%",
               "nb_actions_per_visit": 10.4,
               "avg_time_on_site": 221
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 1241,
-              "nb_users": 0,
-              "nb_visits": 1349,
-              "nb_actions": 12957,
-              "nb_visits_converted": 0,
-              "bounce_count": 176,
-              "sum_visit_length": 279508,
-              "max_actions": 781,
-              "bounce_rate": "13%",
-              "nb_actions_per_visit": 9.6,
-              "avg_time_on_site": 207
             }
           }
         ],
@@ -26486,13 +26486,29 @@
       "stats": {
         "live": [
           {
-            "visits": "36",
+            "visits": "47",
             "actions": "157",
-            "visitors": "36",
+            "visitors": "47",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -26715,22 +26731,6 @@
               "bounce_rate": "42%",
               "nb_actions_per_visit": 3.9,
               "avg_time_on_site": 152
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 1911,
-              "nb_users": 0,
-              "nb_visits": 2208,
-              "nb_actions": 8284,
-              "nb_visits_converted": 0,
-              "bounce_count": 957,
-              "sum_visit_length": 333865,
-              "max_actions": 237,
-              "bounce_rate": "43%",
-              "nb_actions_per_visit": 3.8,
-              "avg_time_on_site": 151
             }
           }
         ],
@@ -27405,13 +27405,29 @@
       "stats": {
         "live": [
           {
-            "visits": "89",
-            "actions": "806",
-            "visitors": "89",
+            "visits": "178",
+            "actions": "1310",
+            "visitors": "178",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -27634,22 +27650,6 @@
               "bounce_rate": "1%",
               "nb_actions_per_visit": 8,
               "avg_time_on_site": 141
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 1241,
-              "nb_users": 1235,
-              "nb_visits": 1335,
-              "nb_actions": 11997,
-              "nb_visits_converted": 0,
-              "bounce_count": 18,
-              "sum_visit_length": 245154,
-              "max_actions": 70,
-              "bounce_rate": "1%",
-              "nb_actions_per_visit": 9,
-              "avg_time_on_site": 184
             }
           }
         ],
@@ -27939,13 +27939,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "3",
-            "visitors": "2",
+            "visits": "4",
+            "actions": "8",
+            "visitors": "4",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -28168,22 +28184,6 @@
               "bounce_rate": "26%",
               "nb_actions_per_visit": 2.1,
               "avg_time_on_site": 53
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 33,
-              "nb_users": 0,
-              "nb_visits": 40,
-              "nb_actions": 89,
-              "nb_visits_converted": 0,
-              "bounce_count": 10,
-              "sum_visit_length": 4912,
-              "max_actions": 9,
-              "bounce_rate": "25%",
-              "nb_actions_per_visit": 2.2,
-              "avg_time_on_site": 123
             }
           }
         ],
@@ -28706,13 +28706,29 @@
       "stats": {
         "live": [
           {
-            "visits": "4",
-            "actions": "29",
-            "visitors": "4",
+            "visits": "1",
+            "actions": "3",
+            "visitors": "1",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -28935,22 +28951,6 @@
               "bounce_rate": "13%",
               "nb_actions_per_visit": 14.5,
               "avg_time_on_site": 394
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 8,
-              "nb_users": 0,
-              "nb_visits": 9,
-              "nb_actions": 138,
-              "nb_visits_converted": 0,
-              "bounce_count": 1,
-              "sum_visit_length": 2374,
-              "max_actions": 50,
-              "bounce_rate": "11%",
-              "nb_actions_per_visit": 15.3,
-              "avg_time_on_site": 264
             }
           }
         ],
@@ -29364,6 +29364,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -29585,22 +29601,6 @@
               "bounce_rate": "0%",
               "nb_actions_per_visit": 10.4,
               "avg_time_on_site": 1185
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 4,
-              "nb_users": 4,
-              "nb_visits": 8,
-              "nb_actions": 153,
-              "nb_visits_converted": 0,
-              "bounce_count": 1,
-              "sum_visit_length": 10161,
-              "max_actions": 71,
-              "bounce_rate": "13%",
-              "nb_actions_per_visit": 19.1,
-              "avg_time_on_site": 1270
             }
           }
         ],
@@ -29898,6 +29898,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -30119,22 +30135,6 @@
               "bounce_rate": "40%",
               "nb_actions_per_visit": 2.3,
               "avg_time_on_site": 150
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 3,
-              "nb_users": 0,
-              "nb_visits": 4,
-              "nb_actions": 8,
-              "nb_visits_converted": 0,
-              "bounce_count": 2,
-              "sum_visit_length": 324,
-              "max_actions": 3,
-              "bounce_rate": "50%",
-              "nb_actions_per_visit": 2,
-              "avg_time_on_site": 81
             }
           }
         ],
@@ -30521,6 +30521,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -30730,22 +30746,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -30910,6 +30910,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -31132,22 +31148,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -31291,13 +31291,29 @@
       "stats": {
         "live": [
           {
-            "visits": "10",
-            "actions": "111",
-            "visitors": "3",
+            "visits": "17",
+            "actions": "118",
+            "visitors": "13",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -31520,22 +31536,6 @@
               "bounce_rate": "25%",
               "nb_actions_per_visit": 11.5,
               "avg_time_on_site": 531
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 31,
-              "nb_users": 0,
-              "nb_visits": 67,
-              "nb_actions": 1200,
-              "nb_visits_converted": 0,
-              "bounce_count": 13,
-              "sum_visit_length": 56346,
-              "max_actions": 180,
-              "bounce_rate": "19%",
-              "nb_actions_per_visit": 17.9,
-              "avg_time_on_site": 841
             }
           }
         ],
@@ -32398,6 +32398,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -32620,22 +32636,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -32779,13 +32779,29 @@
       "stats": {
         "live": [
           {
-            "visits": "7",
-            "actions": "51",
-            "visitors": "1",
+            "visits": "6",
+            "actions": "387",
+            "visitors": "6",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -33008,22 +33024,6 @@
               "bounce_rate": "13%",
               "nb_actions_per_visit": 18.8,
               "avg_time_on_site": 233
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 8,
-              "nb_users": 0,
-              "nb_visits": 13,
-              "nb_actions": 433,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 3396,
-              "max_actions": 96,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 33.3,
-              "avg_time_on_site": 261
             }
           }
         ],
@@ -33978,13 +33978,29 @@
       "stats": {
         "live": [
           {
-            "visits": "2",
-            "actions": "2",
-            "visitors": "2",
+            "visits": "16",
+            "actions": "18",
+            "visitors": "16",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -34208,22 +34224,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -34367,13 +34367,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "3",
+            "actions": "5",
+            "visitors": "3",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -34596,22 +34612,6 @@
               "bounce_rate": "22%",
               "nb_actions_per_visit": 3.6,
               "avg_time_on_site": 2538
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 6,
-              "nb_users": 0,
-              "nb_visits": 9,
-              "nb_actions": 73,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 76980,
-              "max_actions": 23,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 8.1,
-              "avg_time_on_site": 8553
             }
           }
         ],
@@ -34983,6 +34983,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -35192,22 +35208,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -35372,6 +35372,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -35594,22 +35610,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -35753,13 +35753,29 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "1",
-            "visitors": "1",
+            "visits": "2",
+            "actions": "5",
+            "visitors": "2",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -35982,22 +35998,6 @@
               "bounce_rate": "32%",
               "nb_actions_per_visit": 3,
               "avg_time_on_site": 174
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 27,
-              "nb_users": 0,
-              "nb_visits": 32,
-              "nb_actions": 72,
-              "nb_visits_converted": 0,
-              "bounce_count": 17,
-              "sum_visit_length": 4911,
-              "max_actions": 10,
-              "bounce_rate": "53%",
-              "nb_actions_per_visit": 2.3,
-              "avg_time_on_site": 153
             }
           }
         ],
@@ -36663,13 +36663,29 @@
       "stats": {
         "live": [
           {
-            "visits": "338",
-            "actions": "1679",
-            "visitors": "335",
+            "visits": "672",
+            "actions": "3237",
+            "visitors": "669",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -36892,22 +36908,6 @@
               "bounce_rate": "28%",
               "nb_actions_per_visit": 5.5,
               "avg_time_on_site": 239
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 5133,
-              "nb_users": 0,
-              "nb_visits": 6073,
-              "nb_actions": 33127,
-              "nb_visits_converted": 0,
-              "bounce_count": 1631,
-              "sum_visit_length": 1492577,
-              "max_actions": 314,
-              "bounce_rate": "27%",
-              "nb_actions_per_visit": 5.5,
-              "avg_time_on_site": 246
             }
           }
         ],
@@ -38890,13 +38890,29 @@
       "stats": {
         "live": [
           {
-            "visits": "372",
-            "actions": "420",
-            "visitors": "372",
+            "visits": "242",
+            "actions": "343",
+            "visitors": "242",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -39119,22 +39135,6 @@
               "bounce_rate": "86%",
               "nb_actions_per_visit": 1.4,
               "avg_time_on_site": 36
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 5223,
-              "nb_users": 0,
-              "nb_visits": 5233,
-              "nb_actions": 6960,
-              "nb_visits_converted": 0,
-              "bounce_count": 4478,
-              "sum_visit_length": 191377,
-              "max_actions": 25,
-              "bounce_rate": "86%",
-              "nb_actions_per_visit": 1.3,
-              "avg_time_on_site": 37
             }
           }
         ],
@@ -40509,6 +40509,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -40731,22 +40747,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -40897,6 +40897,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -41120,22 +41136,6 @@
               "nb_actions_per_visit": 4,
               "avg_time_on_site": 1767
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 2,
-              "nb_users": 0,
-              "nb_visits": 2,
-              "nb_actions": 15,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 1194,
-              "max_actions": 9,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 7.5,
-              "avg_time_on_site": 597
-            }
           }
         ],
         "countries": [],
@@ -41286,6 +41286,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -41508,22 +41524,6 @@
               "bounce_rate": "0%",
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 6,
-              "nb_users": 0,
-              "nb_visits": 6,
-              "nb_actions": 36,
-              "nb_visits_converted": 0,
-              "bounce_count": 1,
-              "sum_visit_length": 185,
-              "max_actions": 7,
-              "bounce_rate": "17%",
-              "nb_actions_per_visit": 6,
-              "avg_time_on_site": 31
             }
           }
         ],
@@ -42020,6 +42020,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -42242,22 +42258,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -42401,13 +42401,29 @@
       "stats": {
         "live": [
           {
-            "visits": "13",
-            "actions": "42",
-            "visitors": "11",
+            "visits": "7",
+            "actions": "23",
+            "visitors": "6",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -42630,22 +42646,6 @@
               "bounce_rate": "15%",
               "nb_actions_per_visit": 10.1,
               "avg_time_on_site": 535
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 116,
-              "nb_users": 59,
-              "nb_visits": 153,
-              "nb_actions": 1348,
-              "nb_visits_converted": 0,
-              "bounce_count": 24,
-              "sum_visit_length": 62220,
-              "max_actions": 69,
-              "bounce_rate": "16%",
-              "nb_actions_per_visit": 8.8,
-              "avg_time_on_site": 407
             }
           }
         ],
@@ -42988,13 +42988,29 @@
       "stats": {
         "live": [
           {
-            "visits": "1",
-            "actions": "2",
-            "visitors": "1",
+            "visits": "5",
+            "actions": "19",
+            "visitors": "5",
             "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -43217,22 +43233,6 @@
               "bounce_rate": "18%",
               "nb_actions_per_visit": 3.4,
               "avg_time_on_site": 82
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 16,
-              "nb_users": 0,
-              "nb_visits": 20,
-              "nb_actions": 68,
-              "nb_visits_converted": 0,
-              "bounce_count": 2,
-              "sum_visit_length": 318,
-              "max_actions": 9,
-              "bounce_rate": "10%",
-              "nb_actions_per_visit": 3.4,
-              "avg_time_on_site": 16
             }
           }
         ],
@@ -43599,6 +43599,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -43808,22 +43824,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -43988,6 +43988,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -44197,22 +44213,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -44377,6 +44377,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -44599,22 +44615,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -44758,13 +44758,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "3",
+            "actions": "6",
+            "visitors": "3",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -44987,22 +45003,6 @@
               "bounce_rate": "0%",
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 1,
-              "nb_users": 0,
-              "nb_visits": 1,
-              "nb_actions": 4,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 18,
-              "max_actions": 4,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 4,
-              "avg_time_on_site": 18
             }
           }
         ],
@@ -45436,13 +45436,29 @@
       "stats": {
         "live": [
           {
-            "visits": "0",
-            "actions": 0,
-            "visitors": 0,
-            "visitsConverted": 0
+            "visits": "4",
+            "actions": "50",
+            "visitors": "3",
+            "visitsConverted": "0"
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -45665,22 +45681,6 @@
               "bounce_rate": "26%",
               "nb_actions_per_visit": 6,
               "avg_time_on_site": 414
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 21,
-              "nb_users": 0,
-              "nb_visits": 39,
-              "nb_actions": 215,
-              "nb_visits_converted": 0,
-              "bounce_count": 13,
-              "sum_visit_length": 20800,
-              "max_actions": 42,
-              "bounce_rate": "33%",
-              "nb_actions_per_visit": 5.5,
-              "avg_time_on_site": 533
             }
           }
         ],
@@ -47280,6 +47280,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -47502,22 +47518,6 @@
               "nb_actions_per_visit": 0,
               "avg_time_on_site": 0
             }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
           }
         ],
         "countries": [],
@@ -47668,6 +47668,22 @@
           }
         ],
         "visits": [
+          {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
           {
             "date": "2022-09-05",
             "summary": {
@@ -47890,22 +47906,6 @@
               "bounce_rate": "80%",
               "nb_actions_per_visit": 1.4,
               "avg_time_on_site": 60
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 6,
-              "nb_users": 0,
-              "nb_visits": 8,
-              "nb_actions": 10,
-              "nb_visits_converted": 0,
-              "bounce_count": 6,
-              "sum_visit_length": 370,
-              "max_actions": 2,
-              "bounce_rate": "75%",
-              "nb_actions_per_visit": 1.3,
-              "avg_time_on_site": 46
             }
           }
         ],
@@ -48299,6 +48299,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -48508,22 +48524,6 @@
           },
           {
             "date": "2022-08-23",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
-            }
-          },
-          {
-            "date": "2022-08-22",
             "summary": {
               "nb_uniq_visitors": 0,
               "nb_users": 0,
@@ -49035,6 +49035,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -49256,22 +49272,6 @@
               "bounce_rate": "0%",
               "nb_actions_per_visit": 4.5,
               "avg_time_on_site": 348
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 2,
-              "nb_users": 0,
-              "nb_visits": 3,
-              "nb_actions": 28,
-              "nb_visits_converted": 0,
-              "bounce_count": 1,
-              "sum_visit_length": 1147,
-              "max_actions": 16,
-              "bounce_rate": "33%",
-              "nb_actions_per_visit": 9.3,
-              "avg_time_on_site": 382
             }
           }
         ],
@@ -49644,6 +49644,22 @@
         ],
         "visits": [
           {
+            "date": "2022-09-06",
+            "summary": {
+              "nb_uniq_visitors": 0,
+              "nb_users": 0,
+              "nb_visits": 0,
+              "nb_actions": 0,
+              "nb_visits_converted": 0,
+              "bounce_count": 0,
+              "sum_visit_length": 0,
+              "max_actions": 0,
+              "bounce_rate": "0%",
+              "nb_actions_per_visit": 0,
+              "avg_time_on_site": 0
+            }
+          },
+          {
             "date": "2022-09-05",
             "summary": {
               "nb_uniq_visitors": 0,
@@ -49865,22 +49881,6 @@
               "bounce_rate": "0%",
               "nb_actions_per_visit": 4,
               "avg_time_on_site": 10
-            }
-          },
-          {
-            "date": "2022-08-22",
-            "summary": {
-              "nb_uniq_visitors": 0,
-              "nb_users": 0,
-              "nb_visits": 0,
-              "nb_actions": 0,
-              "nb_visits_converted": 0,
-              "bounce_count": 0,
-              "sum_visit_length": 0,
-              "max_actions": 0,
-              "bounce_rate": "0%",
-              "nb_actions_per_visit": 0,
-              "avg_time_on_site": 0
             }
           }
         ],
